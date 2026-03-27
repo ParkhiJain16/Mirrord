@@ -1,15 +1,11 @@
-// =====================
-// LOAD ALL DASHBOARD DATA
-// =====================
+
 async function loadDashboard() {
     await loadStreak()
     await loadWeeklyChart()
     await loadActivityGrid()
   }
   
-  // =====================
-  // STREAK
-  // =====================
+ 
   async function loadStreak() {
     try {
       const response = await fetch('/api/logs/stats/streak')
@@ -24,9 +20,7 @@ async function loadDashboard() {
     }
   }
   
-  // =====================
-  // WEEKLY CHART
-  // =====================
+  
   async function loadWeeklyChart() {
     try {
       const response = await fetch('/api/logs/stats/weekly')
@@ -83,9 +77,6 @@ async function loadDashboard() {
     }
   }
   
-  // =====================
-  // ACTIVITY GRID
-  // =====================
   async function loadActivityGrid() {
     try {
       const response = await fetch('/api/logs/stats/activity')
@@ -116,9 +107,6 @@ async function loadDashboard() {
     return '#e0e0e0'
   }
   
-  // =====================
-  // HABIT PATTERN
-  // =====================
   async function checkPattern() {
     const name = document.getElementById('habit-name').value.trim()
     const dayOfWeek = document.getElementById('habit-day').value
@@ -142,7 +130,4 @@ async function loadDashboard() {
     }
   }
   
-  // =====================
-  // START
-  // =====================
   loadDashboard()
